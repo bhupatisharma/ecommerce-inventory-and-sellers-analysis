@@ -1,0 +1,31 @@
+# Raw and downloaded datasets
+data/
+*.csv
+*.xlsx
+*.parquet
+*.zip
+
+# Database credentials
+.env
+*.env
+postgresql.conf
+pgpass
+
+# Temporary exports
+exports/
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Power BI and operating-system files
+*.pbix.tmp
+.DS_Store
+Thumbs.db
